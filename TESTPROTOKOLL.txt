@@ -1,0 +1,4 @@
+3339 synthetic test cases passed (pure RX core; no ESP32 hardware or ESPHome runtime)
+Python syntax check (__init__.py): passed.
+Original-image instruction byte comparison: 209 Connection Node / 101 Brain ESP-NOW, no mismatches.
+ESPHome compile and device integration: not run (ESPHome toolchain unavailable in this environment).

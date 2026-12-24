@@ -1,0 +1,16 @@
+# Local credentials and ESPHome build outputs
+secrets.yaml
+**/secrets.yaml
+.esphome/
+**/.esphome/
+.pio/
+__pycache__/
+*.pyc
+/test_rx
+/test_rx.exe
+*.bin
+*.apk
+*.xapk
+*.so
+*.zip
+*.tar.gz
